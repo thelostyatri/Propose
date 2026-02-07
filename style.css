@@ -1,0 +1,40 @@
+body {
+    background: radial-gradient(circle, #2d0a15 0%, #120308 100%);
+    color: white;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.hidden { display: none; }
+
+button {
+    background: #ff4d6d;
+    border: none;
+    padding: 15px 30px;
+    color: white;
+    border-radius: 50px;
+    font-weight: bold;
+    margin: 10px;
+    cursor: pointer;
+}
+
+.photo-stack img {
+    width: 80%;
+    border-radius: 15px;
+    border: 3px solid #ff4d6d;
+    margin-bottom: 10px;
+}
+
+#no-btn { transition: 0.2s; position: absolute; }

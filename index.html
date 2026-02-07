@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>For My Favorite Person ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <audio id="bg-music" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="main-container">
+        <section id="landing">
+            <div class="card">
+                <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHpndW1uYm9ueXdwZzR4eHh4eHh4eHh4eHh4eHh4eHh4eHh4JnVwPTE/v4lWv3uVpB4vS/giphy.gif" width="150">
+                <h1>Hey Beautiful!</h1>
+                <p>I have a very special question for you...</p>
+                <button class="primary-btn" onclick="startJourney()">Start the Journey →</button>
+            </div>
+        </section>
+
+        <section id="quiz" class="hidden">
+            <div class="card">
+                <h2>The Love Quiz 📝</h2>
+                <p id="question-text">Who is the lucky one in this relationship?</p>
+                <div class="options">
+                    <button onclick="nextQuestion()">Me (Heena)</button>
+                    <button onclick="wrongAnswer()">You (Lucky guy)</button>
+                    <button onclick="nextQuestion()">Both of us! ❤️</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="hidden">
+            <h2>Our Beautiful Moments 📸</h2>
+            <div class="photo-stack">
+                <img src=https://i.ibb.co/N27Qn96v/IMG-9299.jpg class="slide">
+                
+            </div>
+            <button class="primary-btn" onclick="showFinal()">One Last Thing...</button>
+        </section>
+
+        <section id="final" class="hidden">
+            <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHpndW1uYm9ueXdwZzR4eHh4eHh4eHh4eHh4eHh4eHh4eHh4JnVwPTE/KztT2c4u8mYYUiCi7X/giphy.gif" width="150">
+            <h2>Will you be mine forever?</h2>
+            <div class="btn-group">
+                <button id="yes-btn" onclick="celebrate()">YES! ❤️</button>
+                <button id="no-btn" onmouseover="moveButton()" onclick="moveButton()">No</button>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
